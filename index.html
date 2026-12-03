@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="calisma-modu" content="yayin">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="same-origin">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F9F4F2">
+<title>İş Ortakları Ağı · Keşifteler</title>
+<link rel="stylesheet" href="vendor/leaflet.css?v=a7837102" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H">
+<link rel="stylesheet" href="vendor/MarkerCluster.css?v=614dea0a" integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV">
+<link rel="stylesheet" href="stil.css?v=afc28eab">
+<link rel="icon" href="varlik/logo-yatay.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="atla" href="#ana">İçeriğe geç</a>
+
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-ay" viewBox="0 0 24 24"><path d="M19.5 14.6A8 8 0 1 1 9.4 4.5a6.4 6.4 0 0 0 10.1 10.1z"/></symbol>
+<symbol id="i-bavul" viewBox="0 0 24 24"><rect x="5" y="7.5" width="14" height="11.5" rx="2.2"/><path d="M9.5 7.5V5.2a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v2.3M9 7.5V19M15 7.5V19M8 19v1.8M16 19v1.8"/></symbol>
+<symbol id="i-belge" viewBox="0 0 24 24"><path d="M6.5 3h8l3.5 3.5V21h-11.5z"/><path d="M14.5 3v3.5H18M9 11.5h6M9 15h6"/></symbol>
+<symbol id="i-bilet" viewBox="0 0 24 24"><path d="M3.5 7h17v3.2a1.8 1.8 0 0 0 0 3.6V17h-17v-3.2a1.8 1.8 0 0 0 0-3.6z"/><path d="M15 7.8v1.4M15 11.3v1.4M15 14.8v1.4"/></symbol>
+<symbol id="i-gunes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M5.6 18.4l1.6-1.6M16.8 7.2l1.6-1.6"/></symbol>
+<symbol id="i-bilgi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.6v.4"/></symbol>
+<symbol id="i-bulusma" viewBox="0 0 24 24"><path d="M3 12h5M21 12h-5M5.8 9.2 8.6 12l-2.8 2.8M18.2 9.2 15.4 12l2.8 2.8"/><circle cx="12" cy="12" r="1.9"/></symbol>
+<symbol id="i-eposta" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 6.5 8 6 8-6"/></symbol>
+<symbol id="i-gemi" viewBox="0 0 24 24"><path d="M3.5 15.5h17l-2.6 4.5H6.1z"/><path d="M6.5 15.5v-4.5h11v4.5M9.5 11V7.5h5V11M12 7.5V4"/></symbol>
+<symbol id="i-grup" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><circle cx="16.5" cy="9.5" r="2.4"/><path d="M15.5 14.2a4.6 4.6 0 0 1 5.5 4.8"/></symbol>
+<symbol id="i-harita" viewBox="0 0 24 24"><path d="M3.5 6.2 9 4.2l6 2 5.5-2v13.6l-5.5 2-6-2-5.5 2z"/><path d="M9 4.2v13.6M15 6.2v13.6"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".7"/></symbol>
+<symbol id="i-kalkan" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8 7.5 9.5 4.3-1.5 7.5-4.9 7.5-9.5V6z"/><path d="m8.8 12 2.3 2.3 4.2-4.6"/></symbol>
+<symbol id="i-kalp" viewBox="0 0 24 24"><path d="M12 19.5s-7.5-4.4-7.5-10a4.2 4.2 0 0 1 7.5-2.6 4.2 4.2 0 0 1 7.5 2.6c0 5.6-7.5 10-7.5 10z"/></symbol>
+<symbol id="i-kamera" viewBox="0 0 24 24"><path d="M3.5 9a1.5 1.5 0 0 1 1.5-1.5h2.6L9.3 5h5.4l1.7 2.5H19A1.5 1.5 0 0 1 20.5 9v8.5A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z"/><circle cx="12" cy="13" r="3.4"/></symbol>
+<symbol id="i-konum" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.7-6.5-11a6.5 6.5 0 0 1 13 0c0 5.3-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+<symbol id="i-mesaj" viewBox="0 0 24 24"><path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v8.5a1.5 1.5 0 0 1-1.5 1.5h-8.5L6 20v-3.5H5A1.5 1.5 0 0 1 3.5 15V6.5A1.5 1.5 0 0 1 5 5z"/><path d="M7.5 9.5h9M7.5 12.5h6"/></symbol>
+<symbol id="i-otel" viewBox="0 0 24 24"><path d="M3 6v13M3 15.5h18V19M21 15.5v-3.5a3 3 0 0 0-3-3h-7.5v6.5"/><circle cx="7" cy="12" r="1.9"/></symbol>
+<symbol id="i-otobus" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="2.5"/><path d="M4 11h16M7.5 17v2.5M16.5 17v2.5"/><circle cx="8" cy="14" r=".6"/><circle cx="16" cy="14" r=".6"/></symbol>
+<symbol id="i-pasaport" viewBox="0 0 24 24"><rect x="5.5" y="3" width="13" height="18" rx="2"/><circle cx="12" cy="10" r="3.2"/><path d="M9 16.5h6"/></symbol>
+<symbol id="i-rehber" viewBox="0 0 24 24"><path d="M6 21V4M6 4.5h10.5l-2 3.5 2 3.5H6"/></symbol>
+<symbol id="i-saat" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+<symbol id="i-sehir-turu" viewBox="0 0 24 24"><path d="M3 20.5h18M5 20.5v-9M9.7 20.5v-9M14.3 20.5v-9M19 20.5v-9M2.5 9.5 12 4l9.5 5.5z"/></symbol>
+<symbol id="i-takvim" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+<symbol id="i-telefon" viewBox="0 0 24 24"><path d="M7.5 3.5h3l1.3 4.2-2 1.4a10 10 0 0 0 5.1 5.1l1.4-2 4.2 1.3v3a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 5.5 5.6a2 2 0 0 1 2-2.1z"/></symbol>
+<symbol id="i-ucak" viewBox="0 0 24 24"><path d="M12 3c.9 0 1.5.9 1.5 2v4.6l7 4v1.8l-7-2v4.1l2 1.6v1.4L12 19.6l-3.5.9v-1.4l2-1.6v-4.1l-7 2v-1.8l7-4V5c0-1.1.6-2 1.5-2z"/></symbol>
+<symbol id="i-uyari" viewBox="0 0 24 24"><path d="M12 4 21 19.5H3z"/><path d="M12 10v4.2M12 16.9v.2"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.6 5.2 3.6 8.5S14.6 18.1 12 20.5M12 3.5C9.4 5.9 8.4 8.7 8.4 12s1 6.1 3.6 8.5"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M4.5 19.5 5.6 16A7.8 7.8 0 1 1 8.4 18.6z"/><path d="M9.2 8.6c.4 2.6 2.4 4.9 5.2 5.6l1-1.4-1.9-1-1 .9c-.9-.5-1.6-1.2-2.1-2.1l.9-1-1-1.9z"/></symbol>
+<symbol id="i-yemek" viewBox="0 0 24 24"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M16.5 21V3c-2.2 1.2-3.5 3.7-3.5 7v3h3.5"/></symbol>
+<symbol id="i-ara" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.6 15.6 4.4 4.4"/></symbol>
+<symbol id="i-geri" viewBox="0 0 24 24"><path d="M14.5 5.5 8 12l6.5 6.5"/></symbol>
+<symbol id="i-ileri" viewBox="0 0 24 24"><path d="M9.5 5.5 16 12l-6.5 6.5"/></symbol>
+<symbol id="i-asagi" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6"/></symbol>
+<symbol id="i-kapat" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+<symbol id="i-arti" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-tik" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-indir" viewBox="0 0 24 24"><path d="M12 4.5v11M7.5 11l4.5 4.5 4.5-4.5M4.5 15v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></symbol>
+<symbol id="i-kisi" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
+<symbol id="i-suzgec" viewBox="0 0 24 24"><path d="M4 5.5h16l-6.2 7.3V19l-3.6 1.5v-7.7z"/></symbol>
+<symbol id="i-galeri" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.6"/><path d="m20.5 16-5-5-8.5 8"/></symbol>
+<symbol id="i-su" viewBox="0 0 24 24"><path d="M12 3.5s6 6.8 6 11a6 6 0 0 1-12 0c0-4.2 6-11 6-11z"/><path d="M9.2 14.5a2.8 2.8 0 0 0 2.8 2.8"/></symbol>
+<symbol id="i-yenile" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4.5v4h-4"/></symbol>
+<symbol id="i-araba" viewBox="0 0 24 24"><path d="M4.5 16.5v-4l2-5h11l2 5v4zM6.5 16.5v2M17.5 16.5v2M4.5 12.5h15"/><circle cx="8" cy="14.5" r=".7"/><circle cx="16" cy="14.5" r=".7"/></symbol>
+<symbol id="i-kep" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.5v4c1.5 1.5 3.5 2.2 5.5 2.2s4-.7 5.5-2.2v-4M21.5 9.5v5"/></symbol>
+<symbol id="i-transfer" viewBox="0 0 24 24"><path d="M4 8.5h14l-3-3M20 15.5H6l3 3"/></symbol>
+<symbol id="i-yildiz" viewBox="0 0 24 24"><path d="m12 3.8 2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.6-5 2.6.9-5.6-4-3.9 5.6-.8z"/></symbol>
+<symbol id="i-kopyala" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6A1.5 1.5 0 0 0 14 4.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 10.5V16M8.5 7.8v.2M12 16v-3.2a2.3 2.3 0 0 1 4.6 0V16M12 10.5V16"/></symbol>
+<symbol id="i-facebook" viewBox="0 0 24 24"><path d="M13.5 20.5v-7h2.6l.4-3h-3v-2c0-.9.3-1.5 1.6-1.5h1.6V4.3A21 21 0 0 0 14.4 4C12 4 10.5 5.4 10.5 8v2.5H8v3h2.5v7"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="m10.5 9.5 4 2.5-4 2.5z"/></symbol>
+<symbol id="i-yol" viewBox="0 0 24 24"><path d="M12 3.5 19.5 20 12 16.2 4.5 20z"/></symbol>
+<symbol id="i-kart" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-tablo" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M3.5 10h17M3.5 14.5h17M9.5 5v14"/></symbol>
+<symbol id="i-vcard" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16.5a3.4 3.4 0 0 1 6.4 0M14.5 10h4M14.5 13.5h4"/></symbol>
+<symbol id="i-liste" viewBox="0 0 24 24"><path d="M9 7h11M9 12h11M9 17h11"/><circle cx="5" cy="7" r=".8"/><circle cx="5" cy="12" r=".8"/><circle cx="5" cy="17" r=".8"/></symbol>
+<symbol id="i-daha" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="18.5" cy="12" r="1.4"/></symbol>
+<symbol id="i-goz" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-kilit" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7"/></symbol>
+</defs>
+</svg>
+
+<div id="kilit" class="kilit" hidden>
+  <form id="kilit-form" class="kilit-kart" autocomplete="on" novalidate>
+    <img class="kilit-logo" src="varlik/logo-yatay.svg" alt="keşifteler" width="168" height="49">
+    <h1 class="kilit-baslik">İş Ortakları Ağı</h1>
+    <p class="kilit-giris">Keşifteler ekibine özel. Açmak için parolayı yazın.</p>
+    <input class="gizli" type="text" name="kullanici" autocomplete="username" value="Keşifteler İş Ortakları" tabindex="-1" aria-hidden="true">
+    <label class="alan kilit-alan" for="kilit-parola"><span>Parola</span>
+      <span class="parola-kutu">
+        <input id="kilit-parola" name="parola" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" required>
+        <button type="button" class="parola-goster" id="kilit-goster" aria-label="Parolayı göster" aria-pressed="false"><svg class="ik" aria-hidden="true"><use href="#i-goz"></use></svg></button>
+      </span>
+    </label>
+    <label class="onay"><input type="checkbox" id="kilit-hatirla"><span>Bu cihazda hatırla</span></label>
+    <p id="kilit-hata" class="kilit-hata" role="alert" hidden></p>
+    <button type="submit" class="dug birincil tam" id="kilit-ac"><span id="kilit-ac-metin">Aç</span></button>
+  </form>
+</div>
+
+<header class="ust">
+  <div class="ust-marka">
+    <img class="logo" src="varlik/logo-yatay.svg" alt="keşifteler" width="128" height="37">
+    <span class="slogan" aria-label="yeni nesil seyahat acentesi"><span>yeni nesil</span><span>seyahat acentesi</span></span>
+    <span class="ust-ayrac" aria-hidden="true"></span>
+    <span class="ust-baslik">İş Ortakları Ağı</span>
+  </div>
+  <div class="arama" role="search">
+    <svg class="ik" aria-hidden="true"><use href="#i-ara"></use></svg>
+    <input id="arama" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+           placeholder="Firma, kişi, il, ülke ya da hizmet ara" aria-label="Firma, kişi, il, ülke ya da hizmet ara">
+  </div>
+  <nav class="sekmeler" aria-label="Ekranlar">
+    <button type="button" data-ekran="harita" aria-current="page"><svg class="ik" aria-hidden="true"><use href="#i-harita"></use></svg><span>Harita</span></button>
+    <button type="button" data-ekran="liste"><svg class="ik" aria-hidden="true"><use href="#i-liste"></use></svg><span>Liste</span></button>
+    <button type="button" data-ekran="plan"><svg class="ik" aria-hidden="true"><use href="#i-bavul"></use></svg><span>Tur Planla</span></button>
+    <button type="button" data-ekran="takip"><svg class="ik" aria-hidden="true"><use href="#i-saat"></use></svg><span>Takip</span></button>
+  </nav>
+</header>
+
+<div class="govde">
+  <aside id="filtreler" class="filtreler" aria-labelledby="filtre-baslik">
+    <div class="filtre-ust">
+      <h2 id="filtre-baslik" class="filtre-baslik">Filtreler</h2>
+      <span class="say filtre-rozet" id="filtre-rozet" hidden></span>
+      <span class="arac-bosluk"></span>
+      <button type="button" class="f-temizle" id="filtre-temizle">Temizle</button>
+      <button type="button" class="dug ikon k filtre-kapat" id="filtre-kapat" aria-label="Filtreleri kapat"><svg class="ik" aria-hidden="true"><use href="#i-kapat"></use></svg></button>
+    </div>
+    <div id="filtre-icerik" class="filtre-icerik"></div>
+    <div class="filtre-alt"><button type="button" class="dug birincil tam" id="filtre-uygula">Sonuçları göster</button></div>
+  </aside>
+
+  <main id="ana" tabindex="-1">
+    <section id="ekran-harita" class="ekran ekran-harita" aria-labelledby="h-harita">
+      <h1 id="h-harita" class="gizli">Harita</h1>
+      <div id="harita" class="harita" role="region" aria-label="İş ortakları haritası"></div>
+      <div class="harita-ust">
+        <div class="harita-ust-satir">
+          <div class="bolum-secici mod-secici" role="group" aria-label="Haritada ne gösterilsin">
+            <button type="button" data-mod="ofis" aria-pressed="false"><svg class="ik" aria-hidden="true"><use href="#i-konum"></use></svg><span>Ofisler</span></button>
+            <button type="button" data-mod="hizmet" aria-pressed="true"><svg class="ik" aria-hidden="true"><use href="#i-bulusma"></use></svg><span>Hizmet</span></button>
+            <button type="button" data-mod="ucus" aria-pressed="false"><svg class="ik" aria-hidden="true"><use href="#i-ucak"></use></svg><span>Uçuşlar</span></button>
+          </div>
+          <button type="button" class="hap-dug filtre-ac"><svg class="ik" aria-hidden="true"><use href="#i-suzgec"></use></svg><span>Filtreler</span><span class="say filtre-sayisi" hidden></span></button>
+          <button type="button" id="ucus-secim" class="hap-dug ucus-secim" aria-expanded="false" aria-controls="harita-sayfa" aria-haspopup="dialog" hidden><svg class="ik" aria-hidden="true"><use href="#i-ucak"></use></svg><span id="ucus-secim-metin">Tüm havayolları</span><svg class="ik ok" aria-hidden="true"><use href="#i-asagi"></use></svg></button>
+          <div class="bolum-secici katman-secici" role="group" aria-label="Harita bölgesi">
+            <button type="button" data-katman="tr" aria-pressed="true">Türkiye</button>
+            <button type="button" data-katman="dunya" aria-pressed="false">Dünya</button>
+          </div>
+        </div>
+        <div id="secili-filtreler" class="secili-filtreler" role="group" aria-label="Seçili filtreler" hidden></div>
+      </div>
+      <div class="harita-alt">
+        <p id="harita-ipucu" class="harita-ipucu" role="status" hidden>Bir bölgeye dokun, orada hangi hizmetleri alabileceğini gör</p>
+        <div id="harita-lejant" class="harita-lejant" role="note" aria-label="Harita açıklaması"></div>
+        <button type="button" id="harita-hap" class="harita-hap" aria-expanded="false" aria-controls="harita-sayfa">
+          <svg class="ik" aria-hidden="true"><use href="#i-liste"></use></svg><span id="harita-hap-metin">Harita</span><svg class="ik ok" aria-hidden="true"><use href="#i-ileri"></use></svg>
+        </button>
+      </div>
+      <div id="harita-sayfa" class="harita-sayfa" role="dialog" aria-modal="false" aria-labelledby="harita-sayfa-baslik" hidden>
+        <div class="harita-sayfa-ust">
+          <h2 id="harita-sayfa-baslik" class="h4">İller</h2>
+          <button type="button" class="dug ikon k" id="harita-sayfa-kapat" aria-label="Listeyi kapat"><svg class="ik" aria-hidden="true"><use href="#i-kapat"></use></svg></button>
+        </div>
+        <div id="harita-sayfa-icerik" class="harita-sayfa-icerik"></div>
+      </div>
+      <div id="harita-yok" class="harita-yok" hidden></div>
+    </section>
+
+    <section id="ekran-liste" class="ekran ekran-kaydir" aria-labelledby="h-liste" hidden>
+      <div class="sayfa-bas ekran-baslik">
+        <p class="et">İş ortakları</p>
+        <h1 id="h-liste" class="h1">Liste</h1>
+      </div>
+      <div class="arac-cubugu">
+        <button type="button" class="hap-dug filtre-ac"><svg class="ik" aria-hidden="true"><use href="#i-suzgec"></use></svg><span>Filtreler</span><span class="say filtre-sayisi" hidden></span></button>
+        <div class="sirala-serit" role="group" aria-label="Sıralama">
+          <span class="sirala-et">Sırala</span>
+          <button type="button" class="hap-sec" data-sirala="oncelik" aria-pressed="true">Öncelik</button>
+          <button type="button" class="hap-sec" data-sirala="son_etkilesim" aria-pressed="false">Son temas</button>
+          <button type="button" class="hap-sec" data-sirala="ad" aria-pressed="false">Ad</button>
+        </div>
+        <details class="menu sirala-menu" id="sirala-menu">
+          <summary class="sirala-hap" aria-label="Sıralama"><span id="sirala-metin">Önceliğe göre</span><svg class="ik" aria-hidden="true"><use href="#i-asagi"></use></svg></summary>
+          <div class="menu-kutu sol" role="group" aria-label="Sıralama">
+            <button type="button" class="menu-satir" data-sirala="oncelik" aria-pressed="true">Önceliğe göre<svg class="ik menu-tik" aria-hidden="true"><use href="#i-tik"></use></svg></button>
+            <button type="button" class="menu-satir" data-sirala="son_etkilesim" aria-pressed="false">Son temasa göre<svg class="ik menu-tik" aria-hidden="true"><use href="#i-tik"></use></svg></button>
+            <button type="button" class="menu-satir" data-sirala="ad" aria-pressed="false">Ada göre<svg class="ik menu-tik" aria-hidden="true"><use href="#i-tik"></use></svg></button>
+          </div>
+        </details>
+        <span class="arac-bosluk"></span>
+        <div class="bolum-secici gorunum-secici" role="group" aria-label="Görünüm">
+          <button type="button" data-gorunum="kart" aria-pressed="true"><svg class="ik" aria-hidden="true"><use href="#i-kart"></use></svg>Kart</button>
+          <button type="button" data-gorunum="tablo" aria-pressed="false"><svg class="ik" aria-hidden="true"><use href="#i-tablo"></use></svg>Tablo</button>
+        </div>
+        <details class="menu" id="liste-menu">
+          <summary class="menu-dug" aria-label="Diğer işlemler"><svg class="ik" aria-hidden="true"><use href="#i-daha"></use></svg></summary>
+          <div class="menu-kutu" role="group" aria-label="Diğer işlemler">
+            <button type="button" class="menu-satir" id="csv-indir"><svg class="ik" aria-hidden="true"><use href="#i-indir"></use></svg>CSV indir</button>
+            <button type="button" class="menu-satir" id="sec-mod"><svg class="ik" aria-hidden="true"><use href="#i-vcard"></use></svg>Seç ve vCard indir</button>
+          </div>
+        </details>
+      </div>
+      <p id="liste-ozet" class="liste-ozet" aria-live="polite"></p>
+      <div id="sec-cubugu" class="sec-cubugu" hidden>
+        <span id="sec-say" class="sec-say">Kartlara dokunup seçin</span>
+        <span class="arac-bosluk"></span>
+        <button type="button" class="dug hafif k" id="sec-vazgec">Vazgeç</button>
+        <button type="button" class="dug birincil k" id="vcard-toplu" disabled><svg class="ik" aria-hidden="true"><use href="#i-vcard"></use></svg><span>vCard indir</span></button>
+      </div>
+      <div id="liste-icerik"></div>
+    </section>
+
+    <section id="ekran-plan" class="ekran ekran-kaydir" aria-labelledby="h-plan" hidden>
+      <div class="sayfa-bas">
+        <p class="et">Gelecekteki turlar için</p>
+        <h1 id="h-plan" class="h1">Tur Planla</h1>
+        <p class="giris">Gideceğiniz yeri ve gereken hizmetleri seçin; her hizmet için kime sorabileceğinizi görün.</p>
+      </div>
+      <div class="plan-izgara">
+        <div class="kart">
+          <h2 class="h3">1. Nereye?</h2>
+          <div class="hedef-sec">
+            <label for="hedef-girdi" class="gizli">Ülke ya da il ara</label>
+            <div class="girdi"><svg class="ik" aria-hidden="true"><use href="#i-konum"></use></svg>
+              <input id="hedef-girdi" type="text" autocomplete="off" placeholder="Ülke ya da il, ör. Japonya" role="combobox" aria-expanded="false" aria-controls="hedef-oneri" aria-autocomplete="list" enterkeyhint="done">
+            </div>
+            <ul id="hedef-oneri" class="oneri" role="listbox" hidden></ul>
+          </div>
+          <div id="hedef-secili" class="haplar" aria-live="polite"></div>
+        </div>
+        <div class="kart">
+          <h2 class="h3">2. Hangi hizmetler?</h2>
+          <div id="plan-hizmetler" class="secim-izgara" role="group" aria-label="Hizmetler"></div>
+        </div>
+      </div>
+      <div id="plan-sonuc" aria-live="polite"></div>
+      <div class="plan-eylem" id="plan-eylem" hidden>
+        <button type="button" class="dug ikincil" id="plan-kopyala"><svg class="ik" aria-hidden="true"><use href="#i-kopyala"></use></svg>Planı kopyala</button>
+        <p class="dipnot">Düz metin; WhatsApp'a yapıştırılabilir.</p>
+      </div>
+      <div class="plan-git-kap" id="plan-git-kap" hidden>
+        <button type="button" class="dug birincil tam" id="plan-git"><span id="plan-git-metin">Sonuçları gör</span><svg class="ik" aria-hidden="true"><use href="#i-asagi"></use></svg></button>
+      </div>
+    </section>
+
+    <section id="ekran-takip" class="ekran ekran-kaydir" aria-labelledby="h-takip" hidden>
+      <div class="sayfa-bas">
+        <p class="et">TTI İzmir 2026 sonrası</p>
+        <h1 id="h-takip" class="h1">Takip</h1>
+      </div>
+      <div id="takip-icerik"></div>
+    </section>
+  </main>
+
+  <aside id="cekmece" class="cekmece" role="dialog" aria-modal="false" aria-labelledby="cekmece-baslik" hidden>
+    <div class="cekmece-ust">
+      <button type="button" class="dug ikon k" id="cekmece-geri" aria-label="Geri" hidden><svg class="ik" aria-hidden="true"><use href="#i-geri"></use></svg></button>
+      <span class="cekmece-tutamak" aria-hidden="true"></span>
+      <span id="cekmece-arac" class="cekmece-arac"></span>
+      <button type="button" class="dug ikon k" id="cekmece-kapat" aria-label="Kapat"><svg class="ik" aria-hidden="true"><use href="#i-kapat"></use></svg></button>
+    </div>
+    <div id="cekmece-icerik" class="cekmece-icerik"></div>
+  </aside>
+</div>
+
+<nav class="alt-gezinme" aria-label="Ekranlar">
+  <button type="button" data-ekran="harita" aria-current="page"><svg class="ik" aria-hidden="true"><use href="#i-harita"></use></svg><span>Harita</span></button>
+  <button type="button" data-ekran="liste"><svg class="ik" aria-hidden="true"><use href="#i-liste"></use></svg><span>Liste</span></button>
+  <button type="button" data-ekran="plan"><svg class="ik" aria-hidden="true"><use href="#i-bavul"></use></svg><span>Tur Planla</span></button>
+  <button type="button" data-ekran="takip"><svg class="ik" aria-hidden="true"><use href="#i-saat"></use></svg><span>Takip</span></button>
+</nav>
+
+<div id="perde" class="perde" hidden></div>
+<div id="buyuk-resim" class="buyuk-resim" role="dialog" aria-modal="true" aria-label="Fotoğraf" hidden>
+  <button type="button" class="dug ikon" id="buyuk-kapat" aria-label="Fotoğrafı kapat"><svg class="ik" aria-hidden="true"><use href="#i-kapat"></use></svg></button>
+  <img id="buyuk-img" alt="">
+  <p id="buyuk-alt" class="dipnot"></p>
+</div>
+<div id="bildirim" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="vendor/leaflet.js?v=db49d009" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH"></script>
+<script src="vendor/leaflet.markercluster.js?v=1e4e1d22" integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr"></script>
+<script src="cekirdek.js?v=8a5983b0"></script>
+<script src="app.js?v=7e25a570"></script>
+</body>
+</html>
